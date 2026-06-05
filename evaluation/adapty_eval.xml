@@ -1,0 +1,27 @@
+<!--
+  Illustrative evaluation templates for adapty-mcp-server.
+  The <answer> values are PLACEHOLDERS — replace them with values verified against your
+  own Adapty app before using this as a benchmark. See README.md in this folder.
+-->
+<evaluation>
+  <qa_pair>
+    <question>Using the Adapty tools, list all paywalls and report how many are in the "live" state.</question>
+    <answer>REPLACE_WITH_VERIFIED_COUNT</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>For the paywall titled "Premium Subscription", how many products does it contain?</question>
+    <answer>REPLACE_WITH_VERIFIED_COUNT</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>For the paywall titled "Premium Subscription", does it use the paywall builder? Answer "yes" or "no".</question>
+    <answer>REPLACE_WITH_VERIFIED_YES_OR_NO</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>For the profile with customer_user_id "REPLACE_ME", which access level id is currently present? Give the access_level_id string.</question>
+    <answer>REPLACE_WITH_VERIFIED_ACCESS_LEVEL_ID</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>For the profile with customer_user_id "REPLACE_ME", what is the store_product_id of its subscription?</question>
+    <answer>REPLACE_WITH_VERIFIED_PRODUCT_ID</answer>
+  </qa_pair>
+</evaluation>
